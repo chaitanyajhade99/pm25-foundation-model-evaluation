@@ -1,4 +1,5 @@
-chronos-forecasting>=0.0.4
+chronos-forecasting>=2.0.0
+timesfm[torch] @ git+https://github.com/google-research/timesfm.git
 torch>=2.0.0
 scipy>=1.10.0
 scikit-learn>=1.2.0
