@@ -43,6 +43,7 @@ results/
 *.zip
 *.csv.gz
 summary.txt
+!results_revision/summary.txt
 
 # IDE & OS files
 .vscode/
